@@ -1,4 +1,4 @@
-## The playback speed menu and the page scroll together, making it difficult to view options #21169
+## Display time to when showing Scheduled post #17697
 
 ### Description & Requirements
 
