@@ -1,4 +1,4 @@
-## Menu
+### Menu
 
 - [Description of Repository Chosen](https://github.com/BeatrizAlmeida03/WordPress-Android/wiki/WP-%E2%80%90-Android)
 - [Issue #1](https://github.com/BeatrizAlmeida03/WordPress-Android/wiki/Issue-%231)
