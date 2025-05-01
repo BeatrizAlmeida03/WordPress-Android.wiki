@@ -3,12 +3,6 @@
 ### Description & Requirements
 
 This issue can be found in [Issue #21171](https://github.com/wordpress-mobile/WordPress-Android/issues/21171). It represented a bug in the application. When users selected the video block to insert into a post and chose the option `Insert using URL` to add a link to a YouTube video, the link was not parsed correctly. As a result, the actual video did not display; instead, only the raw link appeared when trying to preview the page.
-
-Before we implemented our solution, this was the behavior of the preview page:
-<br>
-
-(insert image)
-
 <br>
 
 ### Design of the fix
@@ -20,7 +14,7 @@ Next, we searched for the section of the code that handled URLs. After thorough 
 Following that, we inspected the HTML being passed in order to find the root of the problem. We discovered that the link was simply inside a div element, preventing it from being recognized as an actual video. We implemented our solution, and here it is the result:
 <br>
 
-(Insert image with the solution)
+<img width="450" alt="video_working" src="https://github.com/user-attachments/assets/8a41af2e-d5dc-4a82-8cb0-2e1302593ea3" />
 
 <br>
 <br>
