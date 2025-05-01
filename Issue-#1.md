@@ -7,7 +7,8 @@ This issue is detailed in [Issue #21169](https://github.com/wordpress-mobile/Wor
 Before we implemented our solution, this is how the preview page behaved:
 <br>
 
-(insert video)
+[scroll_not_working.webm](https://github.com/user-attachments/assets/a06227d6-b0ca-4f76-8267-34300bf26412)
+
 
 <br>
 
