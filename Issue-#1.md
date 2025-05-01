@@ -9,7 +9,6 @@ Before we implemented our solution, this is how the preview page behaved:
 
 [scroll_not_working.webm](https://github.com/user-attachments/assets/a06227d6-b0ca-4f76-8267-34300bf26412)
 
-
 <br>
 
 ### Design of the fix
@@ -21,7 +20,7 @@ Initially, we believed that the solution to our problem would involve locating t
 In subsequent attempts to fix the issue, we focused on examining the files to understand their functions better and to explore alternative ways to resolve the bug. Eventually, we discovered a file specifically designed to handle nested scrolls, which was exactly our problem. However, this file did not resolve our issue, but it did lead us to our eventual solution. The result was:
 <br>
 
-(Insert video with the solution)
+[scroll_working.webm](https://github.com/user-attachments/assets/e4730b3f-0c93-430f-bc2f-2b5305417c85)
 
 <br>
 <br>
