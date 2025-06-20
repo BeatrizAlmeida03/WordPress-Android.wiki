@@ -10,6 +10,6 @@
 
 ### Authors:
 
-- Beatriz Almeida, up202108860
-- José Henrique Pinheiro, up202108879
+- Beatriz Almeida, up202108860 - 50%
+- José Henrique Pinheiro, up202108879 - 50%
 
